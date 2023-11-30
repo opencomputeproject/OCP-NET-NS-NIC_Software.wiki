@@ -102,7 +102,7 @@ Accurate time measurement is essential to advanced congestion control (e.g., [Sw
 ## Get Involved
 
 * [Mailing List](https://ocp-all.groups.io/g/OCP-Networking)
-*[Networking parent project](http://www.opencompute.org/projects/networking/)
+* [Networking parent project](http://www.opencompute.org/projects/networking/)
 * [Meetings Calendar](https://www.opencompute.org/projects/project-and-ic-meetings-calendar)
 
 ## Regular Project Calls
