@@ -2,7 +2,7 @@
 
 # Welcome the OCP NIC Software subproject WIKI!
 
-**NIC Software** is a subproject of [OCP Networking](https://www.opencompute.org/projects/networking).
+**NIC Software** is a subproject of [OCP Networking](https://github.com/opencomputeproject/OCP-NET-Networking/wiki).
 
 Our goal is to bring together NIC vendors and hyperscaler and other users to spur discussion about relevant NIC features, and then define concrete unambiguous specifications for the API and behavior of each feature.
 
@@ -41,11 +41,11 @@ TBD
 
 *In reverse chronological order*
 
-* **2023-07 OCP Incubation Committee Final Review**: overview for spec v1.0 review [1](https://docs.google.com/presentation/d/1RnbO9Yrgl3nc-_0BvvpZ6V3-76reV1xl5AFAXsNamZs/edit?usp=sharing)
+* **2023-07 OCP Incubation Committee Final Review**: overview for spec [v1.0 review](https://docs.google.com/presentation/d/1RnbO9Yrgl3nc-_0BvvpZ6V3-76reV1xl5AFAXsNamZs/edit?usp=sharing)
 * **2023-03 OCP Networking Monthly Meeting**: status update on core offloads [slides](https://drive.google.com/file/d/1dUdjp44xvsZYIAtcxyvno_46hOaryjr-/view?usp=sharing)
 * **2022 OCP Global Summit**: core offloads: **Hyperscale NICs: performance and features** [slides](https://fntech.sfo2.digitaloceanspaces.com/PresentationMediaUploads/40/2649/OCP-2022-NIC-foundational-offloads-67413e5b30eb9d78cad353bd9968ea63.pdf)
 * **2022 OCP Tech Talks**: crypto offload deep dive: **Scalable NIC inline crypto for hyperscale workloads** [slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/47c145a883e583f9d97ac7636bbf21956e9f9295.pdf)
-* **2021 OCP Global Summit**: introducing the effort: **NICs for Hyperscale Deployments** [slides](https://fntech.sfo2.digitaloceanspaces.com/PresentationMediaUploads/31/1996/NICs-for-hyperscalers-submission-1-c24cc1465b868b21deb33aec8a5af4d6.pdf)[video](https://2021ocpglobal.fnvirtual.app/a/event/1996)
+* **2021 OCP Global Summit**: introducing the effort: **NICs for Hyperscale Deployments** [slides](https://fntech.sfo2.digitaloceanspaces.com/PresentationMediaUploads/31/1996/NICs-for-hyperscalers-submission-1-c24cc1465b868b21deb33aec8a5af4d6.pdf) | [video](https://2021ocpglobal.fnvirtual.app/a/event/1996)
 
 ## Topics
 
